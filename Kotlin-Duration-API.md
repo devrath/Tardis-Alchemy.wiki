@@ -1,3 +1,18 @@
+
+| `Contents` |
+| ---------- |
+| [`Official Documentation`]() |
+| [`Duration Units`]() |
+| [`Representations in Output`]() |
+| [`Representations in Whole Number`]() |
+| [`Handling Negative, Positive Output and Checking Them`]() |
+| [`Handling by Combining Different Duration Inputs`]() |
+| [`Measuring the Time Taken to Execute a Code Block`]() |
+| [`Reversing the Input from Duration to String Input`]() |
+| [`Using ISO Formats: Conversion from Duration to ISO Format and Vice Versa`]() |
+
+
+
 ## `Official Documentation`
 * [Documentation](https://kotlinlang.org/api/latest/jvm/stdlib/kotlin.time/-duration/)
 
@@ -10,19 +25,19 @@
 * HOURS
 * DAYS
 
-## `Representations in output`
+## `Representations in Output`
 
-| Description             | Code                     | Output |
-|-------------------------|--------------------------|--------|
-| One Day                 | `val oneDay: Duration = 1.days`          | `1d`   |
-| One Hour                | `val oneHour: Duration = 1.hours`        | `1h`   |
-| One Minute              | `val oneMinute: Duration = 1.minutes`    | `1m`   |
-| One Second              | `val oneSecond: Duration = 1.seconds`    | `1s`   |
-| One Millisecond         | `val oneMilliSeconds: Duration = 1.milliseconds` | `1ms`  |
-| One Microsecond         | `val oneMicroSeconds: Duration = 1.microseconds` | `1us`  |
-| One Nanosecond          | `val oneNanoSeconds: Duration = 1.nanoseconds`   | `1ns`  |
+| Description     | Code                                           | Output |
+|-----------------|------------------------------------------------|--------|
+| One Day         | `val oneDay: Duration = 1.days`                | `1d`   |
+| One Hour        | `val oneHour: Duration = 1.hours`              | `1h`   |
+| One Minute      | `val oneMinute: Duration = 1.minutes`          | `1m`   |
+| One Second      | `val oneSecond: Duration = 1.seconds`          | `1s`   |
+| One Millisecond | `val oneMilliSeconds: Duration = 1.milliseconds`| `1ms`  |
+| One Microsecond | `val oneMicroSeconds: Duration = 1.microseconds`| `1us`  |
+| One Nanosecond  | `val oneNanoSeconds: Duration = 1.nanoseconds`  | `1ns`  |
 
-## `Representations in whole number`
+## `Representations in Whole Number`
 
 **code**
 ```kotlin
@@ -53,12 +68,14 @@ One Micro Seconds in whole no:---------->  1
 One Nano Seconds in whole no:----------->  1
 ```
 
-## `Handling negative, positive output and checking them`
-There are built-in extensions to check if a duration value is `positive` or `negative`
+## `Handling Negative, Positive Output and Checking Them`
+
+There are built-in extensions to check if a duration value is `positive` or `negative`.
+
 **code**
 ```kotlin
-val startDays : Duration = 9.days
-val finalDays : Duration = 10.days
+val startDays: Duration = 9.days
+val finalDays: Duration = 10.days
 val result = startDays - finalDays
 println("Are inputs positive:--> ${startDays.isPositive() && finalDays.isPositive()}")
 println("Is result negative:--> ${result.isNegative()}")
@@ -69,12 +86,13 @@ Are inputs positive:--> true
 Is result negative:--> true
 ```
 
-## `Handling by combining different duration inputs`
+## `Handling by Combining Different Duration Inputs`
+
 **code**
 ```kotlin
-val sixDays : Duration = 6.days
-val twoHours : Duration = 2.hours
-val fiftyFiveSeconds : Duration = 55.seconds
+val sixDays: Duration = 6.days
+val twoHours: Duration = 2.hours
+val fiftyFiveSeconds: Duration = 55.seconds
 
 val result = sixDays + twoHours + fiftyFiveSeconds
 println("Result:--> $result")
@@ -86,30 +104,32 @@ Result:--> 6d 2h 0m 55s
 Result in Whole No:--> 6
 ```
 
-## `Measuring the time taken to execute a code bock`
+## `Measuring the Time Taken to Execute a Code Block`
+
 **code**
 ```kotlin
-        val timeTaken = measureTime {
-            // Some block of code --> Starting
-            Thread.sleep(5000)
-            // Some block of code --> Ending
-        }
-        println("Result:--> $timeTaken")
+val timeTaken = measureTime {
+    // Some block of code --> Starting
+    Thread.sleep(5000)
+    // Some block of code --> Ending
+}
+println("Result:--> $timeTaken")
 ```
 **output**
 ```kotlin
 Result:--> 5.000973294s
 ```
 
-## `Reversing the input from duration to string input`
+## `Reversing the Input from Duration to String Input`
+
 **code**
 ```kotlin
-        val input = "5d 3h 1s"
-        val parseToDuration = Duration.parseOrNull(input)
-        println("Result:--> ${parseToDuration?.inWholeDays}")
-        val inputTwo = "5d 1s 3s" // ---> Notice the order is important during parcing
-        val parseToDurationWithError = Duration.parseOrNull(inputTwo)
-        println("Result returns error:--> $parseToDurationWithError")
+val input = "5d 3h 1s"
+val parseToDuration = Duration.parseOrNull(input)
+println("Result:--> ${parseToDuration?.inWholeDays}")
+val inputTwo = "5d 1s 3s" // ---> Notice the order is important during parsing
+val parseToDurationWithError = Duration.parseOrNull(inputTwo)
+println("Result returns error:--> $parseToDurationWithError")
 ```
 **output**
 ```kotlin
@@ -117,15 +137,16 @@ Result:--> 5
 Result returns error:--> null
 ```
 
-## `Using ISO formats conversion from Duration to ISO format and vice-versa`
+## `Using ISO Formats: Conversion from Duration to ISO Format and Vice Versa`
+
 **code**
 ```kotlin
-        val sixDays : Duration = 6.days
-        val twoHours : Duration = 2.hours
-        val fiftyFiveSeconds : Duration = 55.seconds
+val sixDays: Duration = 6.days
+val twoHours: Duration = 2.hours
+val fiftyFiveSeconds: Duration = 55.seconds
 
-        println((sixDays + twoHours + fiftyFiveSeconds).toIsoString())
-        println(parseIsoStringOrNull("PT823H3M"))
+println((sixDays + twoHours + fiftyFiveSeconds).toIsoString())
+println(parseIsoStringOrNull("PT823H3M"))
 ```
 **output**
 ```kotlin
