@@ -68,3 +68,35 @@ println("Is result negative:--> ${result.isNegative()}")
 Are inputs positive:--> true
 Is result negative:--> true
 ```
+
+## `Handling by combining different duration inputs`
+**code**
+```kotlin
+val sixDays : Duration = 6.days
+val twoHours : Duration = 2.hours
+val fiftyFiveSeconds : Duration = 55.seconds
+
+val result = sixDays + twoHours + fiftyFiveSeconds
+println("Result:--> $result")
+println("Result in Whole No:--> ${result.inWholeDays}")
+```
+**output**
+```kotlin
+Result:--> 6d 2h 0m 55s
+Result in Whole No:--> 6
+```
+
+## `Measuring the time taken to execute a code bock`
+**code**
+```kotlin
+        val timeTaken = measureTime {
+            // Some block of code --> Starting
+            Thread.sleep(5000)
+            // Some block of code --> Ending
+        }
+        println("Result:--> $timeTaken")
+```
+**output**
+```kotlin
+Result:--> 5.000973294s
+```
