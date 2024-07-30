@@ -1,15 +1,15 @@
 
 | `Contents` |
 | ---------- |
-| [`Official Documentation`]() |
-| [`Duration Units`]() |
-| [`Representations in Output`]() |
-| [`Representations in Whole Number`]() |
-| [`Handling Negative, Positive Output and Checking Them`]() |
-| [`Handling by Combining Different Duration Inputs`]() |
-| [`Measuring the Time Taken to Execute a Code Block`]() |
-| [`Reversing the Input from Duration to String Input`]() |
-| [`Using ISO Formats: Conversion from Duration to ISO Format and Vice Versa`]() |
+| [`Official Documentation`](https://github.com/devrath/Tardis-Alchemy/wiki/Kotlin-Duration-API#official-documentation) |
+| [`Duration Units`](https://github.com/devrath/Tardis-Alchemy/wiki/Kotlin-Duration-API#duration-units) |
+| [`Representations in Output`](https://github.com/devrath/Tardis-Alchemy/wiki/Kotlin-Duration-API#representations-in-output) |
+| [`Representations in Whole Number`](https://github.com/devrath/Tardis-Alchemy/wiki/Kotlin-Duration-API#representations-in-whole-number) |
+| [`Handling Negative, Positive Output and Checking Them`](https://github.com/devrath/Tardis-Alchemy/wiki/Kotlin-Duration-API#handling-negative-positive-output-and-checking-them) |
+| [`Handling by Combining Different Duration Inputs`](https://github.com/devrath/Tardis-Alchemy/wiki/Kotlin-Duration-API#handling-by-combining-different-duration-inputs) |
+| [`Measuring the Time Taken to Execute a Code Block`](https://github.com/devrath/Tardis-Alchemy/wiki/Kotlin-Duration-API#measuring-the-time-taken-to-execute-a-code-block) |
+| [`Reversing the Input from Duration to String Input`](https://github.com/devrath/Tardis-Alchemy/wiki/Kotlin-Duration-API#reversing-the-input-from-duration-to-string-input) |
+| [`Using ISO Formats: Conversion from Duration to ISO Format and Vice Versa`](https://github.com/devrath/Tardis-Alchemy/wiki/Kotlin-Duration-API#using-iso-formats-conversion-from-duration-to-iso-format-and-vice-versa) |
 
 
 
