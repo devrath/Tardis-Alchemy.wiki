@@ -138,6 +138,9 @@ Result returns error:--> null
 ```
 
 ## `Using ISO Formats: Conversion from Duration to ISO Format and Vice Versa`
+* This is useful when you want to send the duration to a server or store it in a database.
+* We can convert into a number and do it, but the downside of this is someone who comes along later might misinterpret it and things can go wrong.
+* We can use a standard way of using `ISO-8061`.
 
 **code**
 ```kotlin
