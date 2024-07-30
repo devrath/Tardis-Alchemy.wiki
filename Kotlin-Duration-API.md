@@ -116,3 +116,19 @@ Result:--> 5.000973294s
 Result:--> 5
 Result returns error:--> null
 ```
+
+## `Using ISO formats conversion from Duration to ISO format and vice-versa`
+**code**
+```kotlin
+        val sixDays : Duration = 6.days
+        val twoHours : Duration = 2.hours
+        val fiftyFiveSeconds : Duration = 55.seconds
+
+        println((sixDays + twoHours + fiftyFiveSeconds).toIsoString())
+        println(parseIsoStringOrNull("PT823H3M"))
+```
+**output**
+```kotlin
+PT146H0M55S
+34d 7h 3m
+```
