@@ -100,3 +100,19 @@ Result in Whole No:--> 6
 ```kotlin
 Result:--> 5.000973294s
 ```
+
+## `Reversing the input from duration to string input`
+**code**
+```kotlin
+        val input = "5d 3h 1s"
+        val parseToDuration = Duration.parseOrNull(input)
+        println("Result:--> ${parseToDuration?.inWholeDays}")
+        val inputTwo = "5d 1s 3s" // ---> Notice the order is important during parcing
+        val parseToDurationWithError = Duration.parseOrNull(inputTwo)
+        println("Result returns error:--> $parseToDurationWithError")
+```
+**output**
+```kotlin
+Result:--> 5
+Result returns error:--> null
+```
