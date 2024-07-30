@@ -22,4 +22,33 @@
 | One Microsecond         | `val oneMicroSeconds: Duration = 1.microseconds` | `1us`  |
 | One Nanosecond          | `val oneNanoSeconds: Duration = 1.nanoseconds`   | `1ns`  |
 
+## `Representations in whole number`
 
+**code**
+```kotlin
+val oneDay: Duration = 1.days
+val oneHour: Duration = 1.hours
+val oneMinute: Duration = 1.minutes
+val oneSecond: Duration = 1.seconds
+val oneMilliSeconds: Duration = 1.milliseconds
+val oneMicroSeconds: Duration = 1.microseconds
+val oneNanoSeconds: Duration = 1.nanoseconds
+
+println("One Day in whole no:-------------------->  ${oneDay.inWholeDays}")
+println("One hours in whole no:------------------>  ${oneHour.inWholeHours}")
+println("One minutes in whole no:---------------->  ${oneMinute.inWholeMinutes}")
+println("One Second in whole no:----------------->  ${oneSecond.inWholeSeconds}")
+println("One Milli Seconds in whole no:---------->  ${oneMilliSeconds.inWholeMilliseconds}")
+println("One Micro Seconds in whole no:---------->  ${oneMicroSeconds.inWholeMicroseconds}")
+println("One Nano Seconds in whole no:----------->  ${oneNanoSeconds.inWholeNanoseconds}")
+```
+**output**
+```kotlin
+One Day in whole no:-------------------->  1
+One hours in whole no:------------------>  1
+One minutes in whole no:---------------->  1
+One Second in whole no:----------------->  1
+One Milli Seconds in whole no:---------->  1
+One Micro Seconds in whole no:---------->  1
+One Nano Seconds in whole no:----------->  1
+```
