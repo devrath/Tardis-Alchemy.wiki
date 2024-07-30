@@ -52,3 +52,19 @@ One Milli Seconds in whole no:---------->  1
 One Micro Seconds in whole no:---------->  1
 One Nano Seconds in whole no:----------->  1
 ```
+
+## `Handling negative, positive output and checking them`
+There are built-in extensions to check if a duration value is `positive` or `negative`
+**code**
+```kotlin
+val startDays : Duration = 9.days
+val finalDays : Duration = 10.days
+val result = startDays - finalDays
+println("Are inputs positive:--> ${startDays.isPositive() && finalDays.isPositive()}")
+println("Is result negative:--> ${result.isNegative()}")
+```
+**output**
+```kotlin
+Are inputs positive:--> true
+Is result negative:--> true
+```
