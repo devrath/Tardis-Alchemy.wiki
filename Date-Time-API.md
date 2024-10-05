@@ -76,3 +76,110 @@ Log.d(tag_name, "Parsed Date:--> $parsedDate") // 2024-10-05
 
 
 # `LocalTime`
+
+### `Current Time and Formatting`
+```kotlin
+import java.time.LocalTime
+import java.time.format.DateTimeFormatter
+
+val time = LocalTime.now()
+
+// Basic time format (24-hour format)
+val timeFormatted = time.format(DateTimeFormatter.ofPattern("HH:mm:ss"))
+Log.d(tag_name, "Current Time (24-Hour):--> $timeFormatted") // e.g., 14:45:30
+
+// 12-hour time format with AM/PM
+val time12Hour = time.format(DateTimeFormatter.ofPattern("hh:mm a"))
+Log.d(tag_name, "Current Time (12-Hour AM/PM):--> $time12Hour") // e.g., 02:45 PM
+```
+
+### `Adding and Subtracting Time`
+```kotlin
+val time = LocalTime.now()
+
+val plusTwoHours = time.plusHours(2)
+val minusThirtyMinutes = time.minusMinutes(30)
+val plusSeconds = time.plusSeconds(120)
+
+Log.d(tag_name, "Time +2 Hours:--> $plusTwoHours") // e.g., 16:45:30
+Log.d(tag_name, "Time -30 Minutes:--> $minusThirtyMinutes") // e.g., 14:15:30
+Log.d(tag_name, "Time +120 Seconds:--> $plusSeconds") // e.g., 14:47:30
+```
+
+### `Comparing Times`
+```kotlin
+val earlierTime = LocalTime.of(9, 30)
+val laterTime = LocalTime.of(14, 45)
+
+val isEarlier = earlierTime.isBefore(laterTime)
+val isLater = earlierTime.isAfter(laterTime)
+
+Log.d(tag_name, "Is Earlier Time Before Later Time?:--> $isEarlier") // true
+Log.d(tag_name, "Is Earlier Time After Later Time?:--> $isLater") // false
+```
+
+### `Getting Specific Parts of the Time`
+```kotlin
+val currentHour = time.hour
+val currentMinute = time.minute
+val currentSecond = time.second
+val currentNano = time.nano
+
+Log.d(tag_name, "Hour:--> $currentHour") // e.g., 14
+Log.d(tag_name, "Minute:--> $currentMinute") // e.g., 45
+Log.d(tag_name, "Second:--> $currentSecond") // e.g., 30
+Log.d(tag_name, "Nanosecond:--> $currentNano") // e.g., 123456789
+```
+
+### `Parsing a String to LocalTime`
+```kotlin
+val timeString = "14:30:45"
+val parsedTime = LocalTime.parse(timeString, DateTimeFormatter.ofPattern("HH:mm:ss"))
+
+Log.d(tag_name, "Parsed Time:--> $parsedTime") // 14:30:45
+```
+
+### `Midnight and Noon Time Constants`
+```kotlin
+val midnight = LocalTime.MIDNIGHT
+val noon = LocalTime.NOON
+
+Log.d(tag_name, "Midnight:--> $midnight") // 00:00
+Log.d(tag_name, "Noon:--> $noon") // 12:00
+```
+
+### `Creating Specific Times`
+```kotlin
+val specificTime = LocalTime.of(9, 30, 15) // 9:30:15 AM
+val specificTimeWithNano = LocalTime.of(9, 30, 15, 123456789) // 9:30:15.123456789 AM
+
+Log.d(tag_name, "Specific Time:--> $specificTime") // 09:30:15
+Log.d(tag_name, "Specific Time with Nanoseconds:--> $specificTimeWithNano") // 09:30:15.123456789
+```
+
+### `Calculating Duration Between Two Times`
+```koltin
+import java.time.Duration
+
+val earlierTime = LocalTime.of(9, 30)
+val laterTime = LocalTime.of(14, 45)
+
+val duration = Duration.between(earlierTime, laterTime)
+
+val hoursBetween = duration.toHours()
+val minutesBetween = duration.toMinutes()
+
+Log.d(tag_name, "Duration Between (Hours):--> $hoursBetween") // e.g., 5
+Log.d(tag_name, "Duration Between (Minutes):--> $minutesBetween") // e.g., 315
+```
+
+
+### `Checking if Time is Before/After Current Time`
+```kotlin
+val targetTime = LocalTime.of(12, 0)
+val isBeforeNow = targetTime.isBefore(time)
+val isAfterNow = targetTime.isAfter(time)
+
+Log.d(tag_name, "Is Target Time Before Now?:--> $isBeforeNow") // true or false
+Log.d(tag_name, "Is Target Time After Now?:--> $isAfterNow") // true or false
+```
