@@ -77,6 +77,28 @@ Log.d(tag_name, "Parsed Date:--> $parsedDate") // 2024-10-05
 
 # `LocalTime`
 
+### `LocalTime formatting options`
+```kotlin
+| Pattern           | Description                       | Example Output |
+|-------------------|-----------------------------------|----------------|
+| `HH:mm:ss`        | 24-hour format (hours:minutes:seconds) | 14:45:30       |
+| `hh:mm a`         | 12-hour format with AM/PM         | 02:45 PM       |
+| `HH:mm`           | 24-hour format (hours:minutes)    | 14:45          |
+| `hh:mm:ss a`      | 12-hour format with seconds and AM/PM | 02:45:30 PM  |
+| `hh:mm:ss.SSS a`  | 12-hour format with milliseconds and AM/PM | 02:45:30.123 PM |
+| `HH:mm:ss.SSS`    | 24-hour format with milliseconds  | 14:45:30.123   |
+| `HH:mm:ss.SSSSSS` | 24-hour format with microseconds  | 14:45:30.123456 |
+| `hh:mm:ss.SSSSSS a`| 12-hour format with microseconds and AM/PM | 02:45:30.123456 PM |
+| `HH:mm:ss:SSSSSSSSS` | 24-hour format with nanoseconds | 14:45:30:123456789 |
+| `hh:mm:ss.SSSSSSSSS a` | 12-hour format with nanoseconds and AM/PM | 02:45:30.123456789 PM |
+| `HH:mm:ss:SSSS`   | 24-hour format with fractional seconds | 14:45:30.1234  |
+| `hh:mm:ss:SSSS a` | 12-hour format with fractional seconds and AM/PM | 02:45:30.1234 PM |
+| `H:mm`            | 24-hour format without leading zero | 9:45           |
+| `h:mm a`          | 12-hour format without leading zero and AM/PM | 9:45 AM        |
+| `kk:mm`           | 24-hour format with 1-24 hours    | 14:45          |
+| `K:mm a`          | 12-hour format (0-11 hours) with AM/PM | 2:45 PM       |
+```
+
 ### `Current Time and Formatting`
 ```kotlin
 import java.time.LocalTime
