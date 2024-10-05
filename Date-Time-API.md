@@ -1,6 +1,10 @@
+<div align="center">
+
 | `Contents` |
 | ---------- |
 | [`LocalDate`](https://github.com/devrath/Tardis-Alchemy/wiki/Date-Time-API#localdate) |
+
+</div>
 
 # `LocalDate`
 
