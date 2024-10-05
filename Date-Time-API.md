@@ -1,6 +1,6 @@
 | `Contents` |
 | ---------- |
-| [`LocalDate`](https://github.com/devrath/Tardis-Alchemy/wiki/Kotlin-Duration-API#official-documentation) |
+| [`LocalDate`](https://github.com/devrath/Tardis-Alchemy/wiki/Date-Time-API#localdate) |
 
 # `LocalDate`
 
