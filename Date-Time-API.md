@@ -335,3 +335,50 @@ println("Current Time: $currentTime")
 ```
 
 # `ZonedDateTime`
+
+### `Getting Current Date and Time with Time Zone`
+```kotlin
+import java.time.ZonedDateTime
+
+val currentZonedDateTime = ZonedDateTime.now()
+println("Current Zoned DateTime: $currentZonedDateTime")
+// Current Zoned DateTime: 2024-10-05T14:23:45.123+02:00[Europe/Paris]
+```
+
+### `Specifying a Different Time Zone`
+```kotlin
+import java.time.ZonedDateTime
+import java.time.ZoneId
+
+val zoneId = ZoneId.of("America/New_York")
+val zonedDateTimeInNY = ZonedDateTime.now(zoneId)
+println("ZonedDateTime in New York: $zonedDateTimeInNY")
+// ZonedDateTime in New York: 2024-10-05T08:23:45.123-04:00[America/New_York]
+```
+
+### `Converting LocalDateTime to ZonedDateTime`
+```kotlin
+import java.time.LocalDateTime
+import java.time.ZoneId
+import java.time.ZonedDateTime
+
+val localDateTime = LocalDateTime.now()
+val zoneId = ZoneId.of("Asia/Tokyo")
+val zonedDateTimeInTokyo = ZonedDateTime.of(localDateTime, zoneId)
+println("ZonedDateTime in Tokyo: $zonedDateTimeInTokyo")
+// ZonedDateTime in Tokyo: 2024-10-05T14:23:45.123+09:00[Asia/Tokyo]
+```
+
+### `Converting ZonedDateTime to Different Time Zones`
+```kotlin
+import java.time.ZonedDateTime
+import java.time.ZoneId
+
+val currentZonedDateTime = ZonedDateTime.now()
+
+// Convert to Los Angeles time zone
+val laZoneId = ZoneId.of("America/Los_Angeles")
+val zonedDateTimeInLA = currentZonedDateTime.withZoneSameInstant(laZoneId)
+println("ZonedDateTime in Los Angeles: $zonedDateTimeInLA")
+// ZonedDateTime in Los Angeles: 2024-10-05T05:23:45.123-07:00[America/Los_Angeles]
+```
