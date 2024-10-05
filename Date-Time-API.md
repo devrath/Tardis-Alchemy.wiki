@@ -4,7 +4,7 @@
 | ---------- |
 | [`LocalDate`](https://github.com/devrath/Tardis-Alchemy/wiki/Date-Time-API#localdate) |
 | [`LocalTime`](https://github.com/devrath/Tardis-Alchemy/wiki/Date-Time-API#localtime) |
-| [`LocalDateTime`](https://github.com/devrath/Tardis-Alchemy/wiki/Date-Time-API#localtime) |
+| [`LocalDateTime`](https://github.com/devrath/Tardis-Alchemy/wiki/Date-Time-API#localdatetime) |
 
 </div>
 
