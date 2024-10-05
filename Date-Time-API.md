@@ -78,7 +78,6 @@ Log.d(tag_name, "Parsed Date:--> $parsedDate") // 2024-10-05
 # `LocalTime`
 
 ### `LocalTime formatting options`
-```kotlin
 | Pattern           | Description                       | Example Output |
 |-------------------|-----------------------------------|----------------|
 | `HH:mm:ss`        | 24-hour format (hours:minutes:seconds) | 14:45:30       |
