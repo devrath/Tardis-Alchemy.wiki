@@ -5,6 +5,7 @@
 | [`LocalDate`](https://github.com/devrath/Tardis-Alchemy/wiki/Date-Time-API#localdate) |
 | [`LocalTime`](https://github.com/devrath/Tardis-Alchemy/wiki/Date-Time-API#localtime) |
 | [`LocalDateTime`](https://github.com/devrath/Tardis-Alchemy/wiki/Date-Time-API#localdatetime) |
+| [`ZonedDateTime`](https://github.com/devrath/Tardis-Alchemy/wiki/Date-Time-API#localdatetime) |
 
 </div>
 
@@ -332,3 +333,5 @@ println("Current Time: $currentTime")
 // Current Date: 2024-10-05
 // Current Time: 14:23:45.123
 ```
+
+# `ZonedDateTime`
