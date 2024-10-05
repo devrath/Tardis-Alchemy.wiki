@@ -3,6 +3,7 @@
 | `Contents` |
 | ---------- |
 | [`LocalDate`](https://github.com/devrath/Tardis-Alchemy/wiki/Date-Time-API#localdate) |
+| [`LocalTime`](https://github.com/devrath/Tardis-Alchemy/wiki/Date-Time-API#localdate) |
 
 </div>
 
@@ -72,3 +73,6 @@ val parsedDate = LocalDate.parse(dateString, formatter)
 
 Log.d(tag_name, "Parsed Date:--> $parsedDate") // 2024-10-05
 ```
+
+
+# `LocalTime`
