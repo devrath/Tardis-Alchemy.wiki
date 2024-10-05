@@ -236,3 +236,99 @@ Log.d(tag_name, "Is Target Time After Now?:--> $isAfterNow") // true or false
 ```
 
 # `LocalDateTime`
+
+### `LocalDateTime formatting options`
+
+| Pattern                      | Description                                    | Example Output           |
+|------------------------------|------------------------------------------------|--------------------------|
+| `yyyy-MM-dd HH:mm:ss`         | ISO date with 24-hour time (hours:minutes:seconds) | 2024-10-05 14:45:30      |
+| `dd-MM-yyyy HH:mm:ss`         | European format date with 24-hour time         | 05-10-2024 14:45:30      |
+| `MM/dd/yyyy hh:mm a`          | US format date with 12-hour time and AM/PM     | 10/05/2024 02:45 PM      |
+| `dd/MM/yyyy hh:mm:ss a`       | European date with 12-hour time and AM/PM      | 05/10/2024 02:45:30 PM   |
+| `EEEE, MMM dd, yyyy HH:mm:ss` | Full day name, abbreviated month, and full time | Saturday, Oct 05, 2024 14:45:30 |
+| `yyyy/MM/dd HH:mm`            | ISO date with 24-hour time (hours:minutes)     | 2024/10/05 14:45         |
+| `yyyy-MM-dd'T'HH:mm:ss`       | ISO standard datetime with T separator         | 2024-10-05T14:45:30      |
+| `MMMM dd, yyyy hh:mm a`       | Full month name, day, year with 12-hour time   | October 05, 2024 02:45 PM|
+| `yyyy.MM.dd HH:mm:ss`         | ISO date with period separator and 24-hour time| 2024.10.05 14:45:30      |
+| `dd-MM-yy HH:mm`              | Short year date with 24-hour time              | 05-10-24 14:45           |
+| `yyyy-MM-dd HH:mm:ss.SSS`     | Date with milliseconds                        | 2024-10-05 14:45:30.123  |
+| `yyyy-MM-dd hh:mm:ss a`       | ISO date with 12-hour time and AM/PM           | 2024-10-05 02:45:30 PM   |
+| `dd MMMM yyyy, HH:mm:ss`      | Day full month name year, 24-hour time         | 05 October 2024, 14:45:30|
+| `EEEE, MMM dd yyyy, hh:mm a`  | Full day name, abbreviated month, 12-hour time with AM/PM | Saturday, Oct 05 2024, 02:45 PM |
+| `yyyy-MM-dd HH:mm:ss:SSSS`    | Date and 24-hour time with fractional seconds  | 2024-10-05 14:45:30.1234 |
+
+
+### `Getting the Current Date and Time`
+
+```kotlin
+import java.time.LocalDateTime
+
+val currentDateTime = LocalDateTime.now()
+println("Current DateTime: $currentDateTime")
+// Current DateTime: 2024-10-05T14:23:45.123
+```
+
+### `Formatting DateTime`
+
+```kotlin
+import java.time.LocalDateTime
+import java.time.format.DateTimeFormatter
+
+val currentDateTime = LocalDateTime.now()
+val formatter = DateTimeFormatter.ofPattern("yyyy-MM-dd HH:mm:ss")
+val formattedDateTime = currentDateTime.format(formatter)
+println("Formatted DateTime: $formattedDateTime")
+// Formatted DateTime: 2024-10-05 14:23:45
+```
+
+### `Comparing Dates`
+
+```kotlin
+import java.time.LocalDateTime
+
+val currentDateTime = LocalDateTime.now()
+val anotherDateTime = LocalDateTime.of(2023, 12, 31, 23, 59)
+
+if (currentDateTime.isAfter(anotherDateTime)) {
+    println("The current date is after the target date.")
+} else {
+    println("The current date is before or the same as the target date.")
+}
+// The current date is after the target date.
+```
+
+### `Adding or Subtracting Time`
+
+```kotlin
+import java.time.LocalDateTime
+
+val currentDateTime = LocalDateTime.now()
+
+// Add 2 days
+val futureDateTime = currentDateTime.plusDays(2)
+
+// Subtract 3 hours
+val pastDateTime = currentDateTime.minusHours(3)
+
+println("Current: $currentDateTime")
+println("Future: $futureDateTime")
+println("Past: $pastDateTime")
+// Current: 2024-10-05T14:23:45.123
+// Future: 2024-10-07T14:23:45.123
+// Past: 2024-10-05T11:23:45.123
+```
+
+### `Converting to LocalDate or LocalTime`
+
+```kotlin
+import java.time.LocalDateTime
+
+val currentDateTime = LocalDateTime.now()
+val currentDate = currentDateTime.toLocalDate()
+val currentTime = currentDateTime.toLocalTime()
+
+println("Current Date: $currentDate")
+println("Current Time: $currentTime")
+// Current Date: 2024-10-05
+// Current Time: 14:23:45.123
+```
