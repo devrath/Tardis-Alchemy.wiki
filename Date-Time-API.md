@@ -4,6 +4,7 @@
 | ---------- |
 | [`LocalDate`](https://github.com/devrath/Tardis-Alchemy/wiki/Date-Time-API#localdate) |
 | [`LocalTime`](https://github.com/devrath/Tardis-Alchemy/wiki/Date-Time-API#localtime) |
+| [`LocalDateTime`](https://github.com/devrath/Tardis-Alchemy/wiki/Date-Time-API#localtime) |
 
 </div>
 
@@ -233,3 +234,5 @@ val isAfterNow = targetTime.isAfter(time)
 Log.d(tag_name, "Is Target Time Before Now?:--> $isBeforeNow") // true or false
 Log.d(tag_name, "Is Target Time After Now?:--> $isAfterNow") // true or false
 ```
+
+# `LocalDateTime`
