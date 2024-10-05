@@ -9,6 +9,27 @@
 
 # `LocalDate`
 
+### `LocalDate formatting options`
+
+| Pattern           | Description                           | Example Output |
+|-------------------|---------------------------------------|----------------|
+| `yyyy-MM-dd`      | ISO standard date (year-month-day)    | 2024-10-05     |
+| `dd-MM-yyyy`      | Day-Month-Year                        | 05-10-2024     |
+| `MM/dd/yyyy`      | US format (month/day/year)            | 10/05/2024     |
+| `dd/MM/yyyy`      | European format (day/month/year)      | 05/10/2024     |
+| `MMMM dd, yyyy`   | Full month name, day, and year        | October 05, 2024 |
+| `E, MMM dd yyyy`  | Abbreviated day, month, and year      | Sat, Oct 05 2024 |
+| `EEE, MMM dd, yyyy`| Abbreviated day, full month, and year| Sat, October 05, 2024 |
+| `dd MMMM, yyyy`   | Day, full month name, and year        | 05 October, 2024 |
+| `yyyy.MM.dd`      | ISO alternative (period separated)    | 2024.10.05     |
+| `yyyy/MM/dd`      | Slash separated year/month/day        | 2024/10/05     |
+| `dd-MM-yy`        | Short year format (two digits)        | 05-10-24       |
+| `EEEE, MMMM dd, yyyy`| Full day name, month name, and year| Saturday, October 05, 2024 |
+| `dd/MMM/yyyy`     | Day, abbreviated month, and year      | 05/Oct/2024    |
+| `yy/MM/dd`        | Short year with slashes              | 24/10/05       |
+
+
+
 ### Using `LocalDate.now()`
 * Here we can get the exciting current date from the device.
 * We can also get specific date information from the device.
