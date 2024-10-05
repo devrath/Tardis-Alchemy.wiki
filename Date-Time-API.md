@@ -115,6 +115,7 @@ Log.d(tag_name, "Current Time (12-Hour AM/PM):--> $time12Hour") // e.g., 02:45 P
 ```
 
 ### `Adding and Subtracting Time`
+
 ```kotlin
 val time = LocalTime.now()
 
@@ -128,6 +129,7 @@ Log.d(tag_name, "Time +120 Seconds:--> $plusSeconds") // e.g., 14:47:30
 ```
 
 ### `Comparing Times`
+
 ```kotlin
 val earlierTime = LocalTime.of(9, 30)
 val laterTime = LocalTime.of(14, 45)
@@ -140,6 +142,7 @@ Log.d(tag_name, "Is Earlier Time After Later Time?:--> $isLater") // false
 ```
 
 ### `Getting Specific Parts of the Time`
+
 ```kotlin
 val currentHour = time.hour
 val currentMinute = time.minute
@@ -153,6 +156,7 @@ Log.d(tag_name, "Nanosecond:--> $currentNano") // e.g., 123456789
 ```
 
 ### `Parsing a String to LocalTime`
+
 ```kotlin
 val timeString = "14:30:45"
 val parsedTime = LocalTime.parse(timeString, DateTimeFormatter.ofPattern("HH:mm:ss"))
@@ -161,6 +165,7 @@ Log.d(tag_name, "Parsed Time:--> $parsedTime") // 14:30:45
 ```
 
 ### `Midnight and Noon Time Constants`
+
 ```kotlin
 val midnight = LocalTime.MIDNIGHT
 val noon = LocalTime.NOON
@@ -170,6 +175,7 @@ Log.d(tag_name, "Noon:--> $noon") // 12:00
 ```
 
 ### `Creating Specific Times`
+
 ```kotlin
 val specificTime = LocalTime.of(9, 30, 15) // 9:30:15 AM
 val specificTimeWithNano = LocalTime.of(9, 30, 15, 123456789) // 9:30:15.123456789 AM
@@ -179,6 +185,7 @@ Log.d(tag_name, "Specific Time with Nanoseconds:--> $specificTimeWithNano") // 0
 ```
 
 ### `Calculating Duration Between Two Times`
+
 ```koltin
 import java.time.Duration
 
@@ -196,6 +203,7 @@ Log.d(tag_name, "Duration Between (Minutes):--> $minutesBetween") // e.g., 315
 
 
 ### `Checking if Time is Before/After Current Time`
+
 ```kotlin
 val targetTime = LocalTime.of(12, 0)
 val isBeforeNow = targetTime.isBefore(time)
